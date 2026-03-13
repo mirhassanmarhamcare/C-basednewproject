@@ -1,0 +1,20 @@
+# Build artifacts
+build/
+bin/
+obj/
+*.exe
+*.obj
+*.o
+
+# Dependencies/Downloads
+downloads/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+NexusDM.db
