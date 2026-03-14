@@ -1,5 +1,7 @@
 #pragma once
 #include "DownloadTask.h"
+#include "HlsEngine.h"
+#include "YtDlpBridge.h"
 #include <string>
 #include <map>
 #include <vector>
@@ -64,6 +66,8 @@ private:
     mutable std::mutex mutex_;
 
     std::map<std::string, std::shared_ptr<DownloadTask>> tasks_;
+    std::map<std::string, std::shared_ptr<HlsEngine>> hlsEngines_;
+    std::map<std::string, std::shared_ptr<YtDlpBridge>> ytdlpBridges_;
     std::vector<std::string> orderedIds_;   // preserves insertion order
 
     ProgressCallback globalCb_;
